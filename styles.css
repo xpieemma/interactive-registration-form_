@@ -1,0 +1,110 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f2f5;
+  color: #333;
+  line-height: 1.8;
+  /* justify-content: center; */
+  /* align-items: center; */
+  min-height: 100vh;
+  margin: 0;
+  padding: 16px;
+}
+
+.container {
+  background: #fff;
+  max-width: 800px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #1a73e8;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input [type="text"],
+textarea {
+  width: 100%;
+  padding: 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.5s;
+}
+
+#submitBtn {
+  background: #999;
+  color: #ffffff;
+}
+#submitBtn:hover {
+  background: #1557b0;
+}
+.hidden {
+  display: none;
+}
+
+.error-message {
+  color: #d93025;
+  font-size: 0.85rem;
+  height: 1rem;
+  display: block;
+  margin-top: 4px;
+}
+#cancelBtn {
+  background: #999;
+  color: #ffffff;
+  margin-left: 8px;
+}
+
+.post-card {
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.post-card h3 {
+  margin-top: 0;
+  color: #222;
+}
+
+.post-meta {
+  font-size: 0.8rem;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.post-actions {
+  margin-top: 15px;
+}
+
+.edit-btn {
+  background: #34a853;
+  color: white;
+  margin-right: 10px;
+}
+.delete-btn {
+  background: #ea4335;
+  color: white;
+}
